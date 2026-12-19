@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- Copyright © 2026 IMM-CONTENT. All rights reserved for copyrightable original contributions. Applicable law, GitHub terms and third-party licenses remain unaffected. -->
-<html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>테스트</title><!-- v1.1 --><style>
+<html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow, noarchive"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>테스트</title><!-- v1.2 --><style>
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#19374c,#071321 55%);color:#edf6ff;font:16px system-ui,sans-serif;min-height:100dvh}main{max-width:600px;margin:auto;padding:22px 16px 120px}h1{font-size:25px;margin:4px 0}h2{font-size:19px}small,.muted{color:#a9c1d3}section,.card{background:linear-gradient(145deg,#1c3a50,#102236);border:1px solid #416079;border-radius:20px;padding:18px;margin:16px 0;box-shadow:0 9px 20px #0005,inset 0 1px 0 #ffffff16}button,input{font:inherit}button{cursor:pointer;color:#fff;background:linear-gradient(#31566d,#1b344b);border:1px solid #53798e;border-radius:12px;padding:12px;min-height:46px;box-shadow:0 3px 0 #071321}button:disabled{opacity:.45;cursor:default}.primary{background:linear-gradient(145deg,#159e90,#08665f);border-color:#72d8cb;width:100%;font-weight:bold;font-size:18px;padding:18px}.hero{display:flex;align-items:center;gap:8px}.hero svg{width:115px;flex-shrink:0}.hero h2{font-size:23px}.count{display:flex;justify-content:space-between;align-items:end;margin:15px 0 8px}.count strong{font-size:30px}.bar{height:8px;background:#081725;border-radius:10px;overflow:hidden}.bar i{display:block;height:100%;background:#6ee7d2}.item{display:flex;align-items:center;gap:8px;border-top:1px solid #395267;padding:14px 0}.thumb{width:64px;height:64px;object-fit:contain;background:#091929;border-radius:10px}.detail{flex:1;min-width:0;text-align:left;background:none;border:0;box-shadow:none;padding:0;overflow-wrap:anywhere}.learn{background:#117e79;border-color:#72d8cb;min-width:58px}.del{background:#482c3a;border-color:#885763;color:#ffc0c5;font-size:14px;min-width:60px}.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,600px);display:flex;gap:6px;background:#0b1b2cf5;border-top:1px solid #416079;padding:10px 12px calc(10px + env(safe-area-inset-bottom));z-index:5}.nav button{flex:1;font-size:13px;background:transparent;border:0;box-shadow:none}.nav button.active{background:#20505c;color:#9bffeb}.nav span{display:block;font-size:23px}input[type=text]{width:100%;padding:13px;background:#091929;border:1px solid #52768b;border-radius:10px;color:white;margin-top:10px}.pick{display:flex;gap:8px}.pick button{flex:1}.preview{display:block;width:100%;height:155px;object-fit:contain;background:#091929;border-radius:12px;margin:12px 0}.preview:not([src]){display:none}.placeholder{padding:25px;text-align:center;background:#091929;border:1px dashed #52768b;border-radius:12px;margin:12px 0}.preview[src]+.placeholder{display:none}#status{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;color:#b8d7e2}#ar{position:fixed;inset:0;background:#000;display:none;overflow:hidden;z-index:20}#close{position:absolute;top:calc(12px + env(safe-area-inset-top));right:12px;z-index:30}#hint{position:absolute;bottom:25px;left:5%;width:90%;background:#000b;text-align:center;padding:12px;z-index:30}dialog{background:#172e43;color:white;border:1px solid #63879b;border-radius:18px;width:min(92%,480px)}dialog::backdrop{background:#000b}dialog img{width:100%;max-height:220px;object-fit:contain} [hidden]{display:none!important}progress{width:100%;accent-color:#65dfc8}
 textarea{width:100%;min-height:160px;background:#091929;color:white;border:1px solid #52768b;border-radius:10px;padding:12px;font:inherit} .notice{padding:12px;border:1px solid #ad8a52;background:#392e20;color:#ffe1a0;border-radius:12px;margin:12px 0} .step{display:flex;gap:14px;align-items:center;margin:12px 0;padding:12px;background:#0b2032;border-radius:12px}.step b{font-size:26px;color:#82e5d5;min-width:48px;text-align:center}.arrow{text-align:center;color:#82e5d5;font-size:24px}#speakAR{position:absolute;bottom:calc(85px + env(safe-area-inset-bottom));left:10%;width:80%;z-index:31;background:#117e79}#status{min-height:24px} #cancelOCR{margin-top:8px;background:#482c3a;border-color:#885763}#ocrDiag{margin:10px 0;color:#b8d7e2;font-size:13px}#ocrDiag summary{cursor:pointer;padding:8px 0}#ocrVisuals figure{margin:10px 0}#ocrVisuals img{width:100%;display:block;background:white;border:1px solid #52768b;border-radius:8px;cursor:zoom-in}#ocrVisuals figcaption{margin:5px 0;color:#d3e9f0}#ocrZoom{width:min(96vw,1100px);max-height:90dvh;padding:10px;background:#0b2032;color:white;border:1px solid #52768b;border-radius:12px;overflow:auto}#ocrZoom img{display:block;max-width:none;min-width:100%;height:auto;margin:8px 0}#ocrZoom button{position:sticky;top:0;z-index:1}#ocrLog{white-space:pre-wrap;overflow-wrap:anywhere;max-height:280px;overflow:auto;background:#091929;padding:10px;border-radius:10px;font-size:12px;line-height:1.5}  .ocr-engines{display:grid;gap:8px}.ocr-engines button{width:100%;text-align:left}#paddleOCR{background:linear-gradient(145deg,#226c69,#194b56);border-color:#69b9ad;font-weight:600}.ocr-note{font-size:13px;line-height:1.45;margin:8px 0}#ocrAdvanced{margin:10px 0 12px;padding:8px 10px;border:1px solid #39566a;border-radius:9px}#ocrAdvanced>summary{color:#b8d7e2;cursor:pointer;font-size:14px}#ocrAdvanced>button{width:100%;margin:8px 0}#paddleChoice{margin:12px 0}#paddleChoice select{display:block;width:100%;background:#091929;border:1px solid #52768b;border-radius:8px;padding:10px;color:white;font:inherit;margin:8px 0}#paddleMeta{font-size:12px;line-height:1.4}#paddleFiles{margin:8px 0 12px;font-size:13px;color:#b8d7e2}#paddleFiles summary{cursor:pointer}.model-file{display:grid;gap:6px;margin:10px 0}.model-file a{color:#91ead7}.model-file input{max-width:100%;font-size:12px}#paddleClearFiles{font-size:12px;min-height:36px;padding:8px}</style></head><body><main><header><small>TEST ENVIRONMENT</small><h1>테스트</h1></header><div id="home"><section><div class="hero"><div><small>TEST ENVIRONMENT</small><h2>테스트 환경</h2><small>기능을 확인하세요.</small></div><svg viewBox="0 0 120 120"><defs><linearGradient id="g"><stop stop-color="#a4fff0"/><stop offset="1" stop-color="#278b99"/></linearGradient></defs><ellipse cx="60" cy="105" rx="48" ry="9" fill="#071321" stroke="#459d9e"/><path d="M60 8 108 35 60 62 12 35Z" fill="url(#g)"/><path d="M12 35 60 62 60 102 12 75Z" fill="#287b89" stroke="#76c8ca"/><path d="M60 62 108 35 108 75 60 102Z" fill="#214c69" stroke="#76c8ca"/><path d="M72 66 96 52 M72 76 96 62 M72 86 90 75" stroke="#a7e4e5" stroke-width="3"/></svg></div><div class="count"><div><small>등록 현황</small><br><strong id="count">0</strong> / 15개</div><div id="remaining"></div></div><div class="bar"><i id="bar"></i></div><p class="muted" id="size"></p></section><section><h2>등록 콘텐츠</h2><p class="muted">콘텐츠를 선택하세요.</p><div id="list"></div><small>필요에 따라 콘텐츠를 삭제하거나 추가하세요.</small></section></div><div id="create" hidden><h2 id="formtitle">새로운 콘텐츠 제작</h2><p class="muted">테스트 데이터를 등록하세요.</p><section><label>콘텐츠 이름<input id="name" type="text" maxlength="80" placeholder="예: 테스트 01"></label></section><div id="picks"></div><section><h2>학습문제 음성 설정 <small>선택</small></h2><p class="muted">문자를 추출하거나 직접 입력하세요. 수식과 보기 번호는 반드시 확인하세요.</p><div class="ocr-engines"><button id="paddleOCR" type="button">▣ 이미지에서 문자 추출</button></div><details id="ocrAdvanced"><summary>OCR 고급 설정</summary><label style="display:flex;align-items:center;gap:8px;margin:8px 0 12px;color:#c8dee8;font-size:14px"><input type="checkbox" id="forcePhotoOCR" style="width:18px;height:18px;accent-color:#159e90">필기·형광펜 사진 정밀 분석·복원 (자동 감지 외 강제 적용)</label><label class="ocr-note" style="display:flex;align-items:center;gap:8px;color:#c8dee8"><input type="checkbox" id="paddleCompareAll" style="width:18px;height:18px;accent-color:#159e90">전처리 이미지도 모두 비교 (선택)</label><p class="muted ocr-note">원본 이미지를 우선 인식하고 필요하면 전처리 영상과 비교합니다. 최초 실행 시 모델 다운로드가 필요합니다.</p><button id="ocr" type="button">▣ 기존 OCR (Tesseract)</button><div id="paddleChoice" hidden><label for="paddleVariant">인식 후보 변경</label><select id="paddleVariant" aria-label="음성 문자로 반영할 인식 후보"></select><p id="paddleMeta" class="muted ocr-note"></p></div><details id="paddleFiles"><summary>모델 다운로드 오류 시 (선택)</summary><p class="muted ocr-note">자동 다운로드가 안 될 때만 공식 파일 두 개를 내려받아 지정하세요. 별도 설치는 필요 없습니다.</p><div class="model-file"><a href="https://huggingface.co/PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx/resolve/5c6f574b8e2230adf4287b33e736d71b9fabd28e/inference.onnx" target="_blank" rel="noopener noreferrer">inference.onnx (약 13.4MB)</a><input id="paddleLocalOnnx" type="file" accept=".onnx" aria-label="ONNX 모델 파일"></div><div class="model-file"><a href="https://huggingface.co/PaddlePaddle/korean_PP-OCRv5_mobile_rec_onnx/resolve/5c6f574b8e2230adf4287b33e736d71b9fabd28e/inference.yml" target="_blank" rel="noopener noreferrer">inference.yml (문자 사전 및 설정)</a><input id="paddleLocalYaml" type="file" accept=".yml,.yaml" aria-label="YAML 모델 설정"></div><button id="paddleClearFiles" type="button">모델 파일 선택 해제</button></details></details><button id="cancelOCR" type="button" hidden>문자 추출 취소</button><p id="ocrStatus" role="status" aria-live="polite"></p><details id="ocrDiag" hidden><summary>OCR 진단 정보</summary><details id="ocrImageDetails" hidden><summary>OCR 전처리 이미지 비교</summary><p class="muted">이미지를 누르면 확대합니다. 복원 영상은 문자 추출 전용 후보이며 실제 AR 이미지는 변경하지 않습니다.</p><div id="ocrVisuals"></div></details><pre id="ocrLog" tabindex="0"></pre></details><label for="speechText">음성 문자</label><textarea id="speechText" placeholder="추출한 문자가 자동으로 표시됩니다. 직접 입력하거나 수정할 수 있습니다."></textarea><div class="pick"><button id="previewSpeech">▶ 음성 미리 듣기</button><button id="stopSpeech">■ 정지</button></div></section><div id="limitNotice" class="notice" hidden>최대 등록 개수(15개)에 도달했습니다. 홈에서 콘텐츠를 삭제한 후 등록해 주세요.</div><button id="save" class="primary" disabled>AR 콘텐츠 생성 및 저장</button><p class="muted">신규 또는 변경된 인지대상만 AR 인식 데이터를 생성합니다.</p></div><div id="help" hidden><section><h2>이용 안내</h2><p>기능 테스트 안내</p><div class="step"><b>01<br>▧</b><div><strong>인지대상 준비</strong><p>선명한 사진이나 출력물을 준비합니다.</p></div></div><div class="arrow">↓</div><div class="step"><b>02<br>▤</b><div><strong>학습문제 준비</strong><p>문제와 보기가 잘 보이도록 촬영하거나 파일을 선택합니다.</p></div></div><div class="arrow">↓</div><div class="step"><b>03<br>⊕</b><div><strong>콘텐츠 제작</strong><p>이름과 사진 두 장을 등록합니다. 음성이 필요하면 문자 추출 후 수정하고 미리 듣습니다.</p></div></div><div class="arrow">↓</div><div class="step"><b>04<br>▣</b><div><strong>생성 및 저장</strong><p>처리가 끝나면 홈에서 썸네일과 등록 개수를 확인합니다.</p></div></div><div class="arrow">↓</div><div class="step"><b>05<br>◎</b><div><strong>AR 실행</strong><p>홈에서 원하는 콘텐츠의 학습 버튼을 누르고 카메라 권한을 허용한 뒤 인지대상을 비춥니다. 음성 버튼은 등록된 문자가 있을 때 사용할 수 있습니다.</p></div></div></section><section><h2>등록 관리</h2><div class="step"><b>↻</b><div>최대 15개 등록 가능. 필요에 따라 삭제 및 추가하세요.</div></div><p>홈의 콘텐츠 이름을 누르면 확인 및 수정할 수 있습니다.</p></section><section><h2>문제가 발생하면</h2><div class="step"><b>!</b><div>진행률이 멈추면 잠시 기다리세요. 안내가 나타나면 새로고침하여 기존 목록을 확인하고 다시 등록하세요.</div></div><div class="step"><b>↻</b><div>이미지를 읽을 수 없으면 다시 선택하거나 촬영한 후 저장을 재시도하세요. 계속 실패하면 브라우저를 종료하고 다시 접속하세요.</div></div><p>카메라 오류 시 다른 카메라 앱을 종료하고 권한을 확인하세요. OCR은 원본의 글자 위치를 분석하고 필요한 줄을 다시 읽습니다. 완료 안내가 표시되어도 원본과 비교하세요. 오류 시 진단 정보를 펼쳐 확인하거나 직접 입력할 수 있습니다. 음성이 나오지 않으면 기기 음량과 한국어 음성 지원을 확인하세요.</p><p>비슷한 인지대상은 혼동될 수 있습니다. 반사광과 흐릿한 사진을 피하세요. 사이트 데이터 삭제 시 학습자료가 사라질 수 있으므로 원본을 보관하세요. OCR 초기 실행에는 인터넷 연결이 필요합니다. 사진 정밀 모드는 별도 한글 모델을 내려받을 수 있으며, 실패하면 기본 OCR로 계속합니다. [이미지에서 문자 추출]을 누르면 PaddleOCR가 원본을 먼저 읽고 인식된 문자를 음성 문자란에 표시합니다. 원본과 대조하여 필요한 부분을 수정한 뒤 미리 들으세요. 다른 영상 비교, 필기 사진 정밀 분석, 기존 OCR(Tesseract)은 OCR 고급 설정에서 사용할 수 있습니다.</p></section></div><progress id="progress" max="100" hidden></progress><p id="status" role="status">준비 중…</p></main><dialog id="ocrZoom"><button type="button" id="ocrZoomClose">닫기</button><img id="ocrZoomImage" alt="OCR 전처리 이미지 확대"></dialog><nav class="nav"><button data-page="home" class="active"><span>⌂</span>홈</button><button data-page="create"><span>⊕</span>콘텐츠 제작</button><button data-page="help"><span>ⓘ</span>이용 안내</button></nav><dialog id="dialog"></dialog><div id="ar"><button id="close">종료</button><button id="speakAR" hidden>🔊 문제 음성 듣기</button><div id="hint"></div></div><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script><script type="module">
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
@@ -444,7 +444,7 @@ function photoCenterSpacing(text,candidates,r){
  return compactText(out)===a?{text:out,count:remove.size}:null;
 }
 
-const OCR_VERSION='1.1',CIRCLES='①②③④⑤⑥⑦⑧⑨⑩';
+const OCR_VERSION='1.2',CIRCLES='①②③④⑤⑥⑦⑧⑨⑩';
 const ocrDiag=$('ocrDiag'),ocrLog=$('ocrLog');
 let ocrAbort=null;
 const hangul=/[가-힣]/;
@@ -1279,6 +1279,136 @@ function paddleCreateClient(progress,guard){
 }
 // The physical text-line geometry (not the recognized text) comes from v0.7.
 // Crop only the actual option body; infer the ordinal from the verified ring position.
+// v1.2: detect an actual two-column, two-row block of four circled options.
+// Keep logical cell crops separate from physical rows; never crop a stem as a choice.
+function paddleGridMarker(gray,w,h,r,xs){
+ if(xs.length<2)return null;
+ const hh=r.y1-r.y0,a=xs[0][0];let b=xs[0][1],j=1;
+ while(j<xs.length&&xs[j][0]-b<=hh*.09&&xs[j][1]-a<=hh*1.24){b=xs[j][1];j++;}
+ const body=xs[j]?.[0],ww=b-a;
+ if(!Number.isFinite(body)||ww<hh*.43||ww>hh*1.36||body-b<hh*.10||body-b>hh*1.35)return null;
+ // Sample circumference. Both half outlines have to exist; arbitrary Hangul
+ // or a long underline cannot supply four independently aligned markers.
+ const top=Math.max(0,r.y0-Math.round(hh*.18)),bottom=Math.min(h,r.y1+Math.round(hh*.18));
+ let y0=bottom,y1=top;
+ for(let y=top;y<bottom;y++){let n=0;for(let x=a;x<b;x++)if(gray[y*w+x]<230)n++;if(n>=Math.max(1,ww*.075)){y0=Math.min(y0,y);y1=Math.max(y1,y+1)}}
+ if(y1<=y0||ww/(y1-y0)<.51||ww/(y1-y0)>1.5)return null;
+ const cx=(a+b-1)/2,cy=(y0+y1-1)/2,rx=(ww-1)/2,ry=(y1-y0-1)/2;
+ let n=0,quadrants=[0,0,0,0];
+ for(let i=0;i<24;i++){const angle=Math.PI*2*i/24;let hit=false;for(const k of [.70,.80,.90,1,1.08]){const x=Math.round(cx+Math.cos(angle)*rx*k),y=Math.round(cy+Math.sin(angle)*ry*k);if(x>=0&&x<w&&y>=0&&y<h&&gray[y*w+x]<230){hit=true;break}}
+ if(hit){n++;quadrants[Math.floor(i/6)]++}}
+ return n>=17&&quadrants.every(v=>v>=3)?{x0:a,x1:b,bodyX:body,y0,y1,coverage:n}:null;
+}
+function paddleGridPair(gray,layout,r){
+ const {w,h,typical}=layout,hh=r.h;
+ if(!Number.isFinite(hh)||hh<typical*.42||hh>typical*1.7)return null;
+ let split=-1,best=0;
+ for(let j=1;j<r.xs.length;j++){
+  const gap=r.xs[j][0]-r.xs[j-1][1];
+  if(gap>Math.max(w*.075,hh*2.30)&&gap>best){best=gap;split=j;}
+ }
+ if(split<0)return null;
+ const a=r.xs.slice(0,split),b=r.xs.slice(split),left=paddleGridMarker(gray,w,h,r,a),right=paddleGridMarker(gray,w,h,r,b);
+ if(!left||!right||right.x0-left.x0<w*.24||right.x0-left.x0>w*.83)return null;
+ if(a.at(-1)[1]-left.bodyX<hh*.45||b.at(-1)[1]-right.bodyX<hh*.45)return null;
+ const mid=Math.round((a.at(-1)[1]+right.x0)/2);
+ return [{...r,x0:a[0][0],x1:a.at(-1)[1],ring:left,xs:a,cellLeft:layout.box.x0,cellRight:mid},
+         {...r,x0:b[0][0],x1:b.at(-1)[1],ring:right,xs:b,cellLeft:mid,cellRight:layout.box.x1}];
+}
+// Search uncovered gaps within the stem. Lower projection threshold locally on
+// short printed fragments, with a text-sized height, width and ink gate.
+function paddleRecoverStemGaps(gray,layout,stem,firstChoice){
+ const {w,h,typical:t}=layout,cut=layout.threshold;
+ const rows=[],left=Math.max(layout.box.x0,Math.floor(Math.min(...stem.filter(r=>r.x0>w*.006).map(r=>r.x0),firstChoice.x0)-t*.55));
+ const right=Math.min(layout.box.x1,Math.ceil(left+t*7));
+ if(!Number.isFinite(left)||right-left<t)return stem;
+ for(let i=0;i<stem.length;i++){
+  const prev=stem[i],next=stem[i+1]||firstChoice;rows.push(prev);
+  const from=Math.max(0,prev.y1+Math.round(t*.09)),to=Math.min(h,next.y0-Math.round(t*.09));
+  if(to-from<t*.55||to-from>t*5)continue;
+  const p=new Uint32Array(to-from);
+  for(let y=from;y<to;y++)for(let x=left;x<right;x++)p[y-from]+=+(gray[y*w+x]<cut);
+  const bands=runs(p.length,i=>p[i]>=Math.max(2,Math.round(t*.13)),Math.max(1,Math.round(t*.18)));
+  for(const [a,b] of bands){
+   const y0=from+a,y1=from+b,hh=b-a;
+   if(hh<t*.40||hh>t*1.5)continue;
+   const cols=new Uint16Array(right-left);let ink=0,outside=0;
+   for(let y=y0;y<y1;y++)for(let x=layout.box.x0;x<layout.box.x1;x++)if(gray[y*w+x]<cut){if(x>=left&&x<right){cols[x-left]++;ink++;}else outside++;}
+   const xs=runs(cols.length,i=>cols[i]>=Math.max(1,Math.round(hh*.06)),0).map(([x,z])=>[x+left,z+left]);
+   if(!xs.length)continue;
+   const x0=xs[0][0],x1=xs.at(-1)[1],ww=x1-x0;
+   if(ww<hh*.65||ww>t*5.5||x0>left+t*1.3||ink<t*t*.085||outside>ink*.50||xs.length<2)continue;
+   rows.push({x0,x1,y0,y1,h:hh,xs,ink,recoveredShort:true});
+  }
+ }
+ return rows.sort((a,b)=>a.y0-b.y0);
+}
+function paddleGridPlan(base,gray){
+ const rows=base.rows,t=base.typical;
+ if(rows.length<3||!Number.isFinite(t)||t<5)return null;
+ // A grid must be two adjacent bands, with four rim shapes and vertically
+ // aligned marker positions. Allow later text (e.g. explanation) separately.
+ for(let i=1;i+1<rows.length;i++){
+  const p=paddleGridPair(gray,base,rows[i]),q=paddleGridPair(gray,base,rows[i+1]);
+  if(!p||!q)continue;
+  if(rows[i+1].y0-rows[i].y1>t*2.5||rows[i+1].y0<=rows[i].y0)continue;
+  if(p.some((c,k)=>Math.abs(c.ring.x0-q[k].ring.x0)>t*.65||Math.abs(c.ring.bodyX-q[k].ring.bodyX)>t*.8))continue;
+  const stem=paddleRecoverStemGaps(gray,base,rows.slice(0,i),rows[i]);
+  const all=[...stem,...p,...q,...rows.slice(i+2)];if(all.length>24)continue;const choices=[stem.length,stem.length+1,stem.length+2,stem.length+3];
+  const plans=all.map((r,k)=>{
+   const cell=choices.includes(k),prev=[...all.slice(0,k)].reverse().find(z=>z.y0<r.y0),next=all.slice(k+1).find(z=>z.y0>r.y0);
+   const padY=Math.max(1,Math.round(r.h*.15)),padX=Math.max(2,Math.round(r.h*.18));
+   const bounds={x0:Math.max(cell?r.ring.x1+1:base.box.x0,(cell?r.ring.bodyX:r.x0)-padX),
+     x1:Math.min(cell?r.cellRight:base.box.x1,r.x1+padX),
+     y0:Math.max(base.box.y0,prev?Math.floor((prev.y1+r.y0)/2):base.box.y0,r.y0-padY),
+     y1:Math.min(base.box.y1,next?Math.ceil((next.y0+r.y1)/2):base.box.y1,r.y1+padY)};
+   // No recognized marker text in the body crop. The four rim positions
+   // establish row-major ordinal numbering (left to right, top to bottom).
+   if(bounds.x1<=bounds.x0||bounds.y1<=bounds.y0)throw Error('2열 보기 좌표가 비어 있습니다.');
+   const label=(!cell&&k>=stem.length+4&&base.photo)?reverseLabelBox(gray,base.w,r,base.threshold):null;
+   if(label&&label.label.x1>label.label.x0&&label.body.x1>label.body.x0)return {parts:[{box:label.label,reverse:true},{box:{...bounds,x0:Math.max(bounds.x0,label.body.x0-1)},reverse:false}],choice:false};
+   return {parts:[{box:bounds,reverse:false}],choice:cell};
+  });
+  return {...base,rows:all,choices,tailStart:stem.length+4,grid:true,gridStem:stem.length,gridRecovered:stem.filter(r=>r.recoveredShort).length,reliable:true,gridPlans:plans};
+ }
+ return null;
+}
+// Prevent legacy one-column numbering on an unverified repeated wide gap.
+function paddleSuspectGrid(layout){
+ const {rows,w,typical:t}=layout;
+ if(!Number.isFinite(t))return false;
+ const wide=r=>r.xs?.slice(1).some((x,i)=>x[0]-r.xs[i][1]>Math.max(w*.075,r.h*2.30)&&x[0]-r.x0>w*.24);
+ return rows.some((r,i)=>i>0&&i+1<rows.length&&wide(r)&&wide(rows[i+1]));
+}
+function paddleResolveLayout(base,ac){
+ // Only promote a second path with positive geometry evidence, so one-column
+ // inputs (including the previously passing 17) keep their exact old plans.
+ const grid=paddleGridPlan(base,ac.gray);
+ if(grid)return grid;
+ if(ac.otherGray&&base.photo&&(base.choices.length!==4||paddleSuspectGrid(base))){
+  const other=analyzePhotoLayout(ac.otherGray,base.w,base.h),alternative=paddleGridPlan(other,ac.otherGray);
+  if(alternative)return alternative;
+ }
+ if(paddleSuspectGrid(base))throw Error('가로 배열 보기 구조를 확인하지 못했습니다. 원문을 더 선명하게 촬영하거나 직접 입력하세요. 잘못된 번호/누락을 방지하기 위해 자동 반영하지 않습니다.');
+ return base;
+}
+function paddleGridPrompt(texts,layout){
+ // Printed Korean paragraph wraps can split a word at the paper margin.
+ // Join only near a shared right margin, with aligned continuation starts.
+ // Keep other physical line breaks; never change recognized internal spaces.
+ const stem=layout.rows.slice(0,layout.gridStem),long=stem.filter(r=>r.x1-r.x0>layout.w*.43);
+ const right=median(long.map(r=>r.x1)),left=median(stem.filter(r=>!r.recoveredShort&&r.x0>layout.w*.006).map(r=>r.x0));
+ const t=layout.typical;let out=texts[0]?.text||'';
+ for(let i=1;i<stem.length;i++){
+  const prev=stem[i-1],row=stem[i],a=texts[i-1].text,b=texts[i].text;
+  const wraps=prev.x1-prev.x0>layout.w*.43&&Math.abs(prev.x1-right)<=t*.85&&(!Number.isFinite(left)||Math.abs(row.x0-left)<=t*1.1);
+  // Geometry suggests a hard wrap; keep printed punctuation/Latin units intact.
+  const join=wraps&&/[가-힣]$/.test(a)&&/^[가-힣]/.test(b)?'':wraps?' ':'\n';
+  out+=join+b;
+ }
+ return out;
+}
+
 function paddleRowPlan(layout,gray,i){
  const r=layout.rows[i],isChoice=layout.choices.includes(i),body=isChoice?r.ring?.bodyX:r.x0;
  if(!Number.isFinite(body))throw Error('보기 본문 위치 미확인');
@@ -1332,7 +1462,7 @@ function paddleAssemble(rows,layout){
  // Missing rows/parts remain visible and disable application. Never borrow the old OCR
  // text to make a new engine look complete, and never make up answer numbers.
  const missing=rows.filter(r=>!r.complete).map(r=>r.index+1),texts=rows.map(r=>({text:r.text||(r.complete?'':'[미인식 '+(r.index+1)+'행]')}));
- const text=buildRows(texts,layout.choices,layout.tailStart??rows.length);
+ const text=layout.grid?[paddleGridPrompt(texts,layout),...layout.choices.map((r,i)=>CIRCLES[i]+' '+texts[r].text),...texts.slice(layout.tailStart).map(r=>r.text)].join('\n'):buildRows(texts,layout.choices,layout.tailStart??rows.length);
  return {text,complete:missing.length===0&&!!text.trim(),missing};
 }
 // Scores are token-confidence summaries, NOT measured accuracy.
@@ -1364,11 +1494,12 @@ async function runPaddleOCR(source,forcePhoto,onVariant,localFiles=null,compareA
  const notify=message=>{if(!guard.cancelled)setOCRStatus(message);};
  try{
   notify('PaddleOCR · 원본 및 물리적 줄 분석 중…');ac=await analysisCanvas(source);
-  const layout=selectOCRLayout(ac,forcePhoto,true);check();
-  appendOCRLog('v1.0 PaddleOCR | 한국어 PP-OCRv5 ONNX / 원본 우선 / 공백·문장부호 보존 / 기존 물리적 줄 구조 재사용 | '+layout.rows.length+'행 / '+layout.choices.length+'개 원형 번호 / '+(layout.reliable?'구조 가능':'구조 미확인'));
+  const baseLayout=selectOCRLayout(ac,forcePhoto,true);const layout=paddleResolveLayout(baseLayout,ac);check();
+  if(layout.grid)appendOCRLog('v1.2 2열 보기 확인: 지문 '+layout.gridStem+'행 (짧은 줄 '+layout.gridRecovered+'개 복구), 원형 위치 4개, 좌→우·상→하 개별 보기 인식');
+  appendOCRLog('v1.2 PaddleOCR | 한국어 PP-OCRv5 ONNX / 원본 우선 / 공백·문장부호 보존 | '+layout.rows.length+'행 / '+layout.choices.length+'개 원형 번호 / '+(layout.reliable?'구조 가능':'구조 미확인'));
   if(ac.photo)try{publishOCRPreviews(ac,true)}catch(e){appendOCRLog('전처리 미리보기 표시 실패: '+(e.message||e));}
   if(!layout.reliable||!layout.rows.length||layout.rows.length>24)throw Error('신규 OCR은 물리적 줄 구조가 확인된 한 문제 사진만 지원합니다. 한 문제를 선명하게 촬영하거나 기존 OCR을 이용하세요.');
-  const plans=layout.rows.map((r,i)=>paddleRowPlan(layout,ac.gray,i));
+  const plans=layout.grid?layout.gridPlans:layout.rows.map((r,i)=>paddleRowPlan(layout,ac.gray,i));
   const variants=paddleVariants(ac);if(ac.restoredCanvas&&!ac.restorationOK)appendOCRLog('복원 영상 구조 불일치: 신규 OCR 후보에서 제외');
   const anticipated=variants.length*plans.reduce((n,p)=>n+p.parts.length,0);
   if(anticipated>100)throw Error('비교할 줄이 너무 많습니다. 한 문제씩 촬영하세요.');
@@ -1453,7 +1584,7 @@ function applyPaddleCandidate(item){
  if(current.trim()&&current!==item.text&&!confirm('기존 음성 문자를 새 인식 결과로 교체할까요?'))return false;
  $('speechText').value=item.text;
  paddleComparison.appliedId=item.id;
- appendOCRLog('v1.1 음성 문자 반영: '+item.label+' / 원문 대조 필요');
+ appendOCRLog('v1.2 음성 문자 반영: '+item.label+' / 원문 대조 필요');
  return true;
 }
 $('paddleVariant').onchange=()=>{
@@ -1480,7 +1611,7 @@ $('paddleOCR').onclick=async()=>{
  clearPaddleComparison();paddleComparison.source=source;
  ocrBusy=true;busy=true;update();resetOCRDiag();$('cancelOCR').hidden=false;
  try{
-  appendOCRLog('OCR v1.1 / v1.0 PaddleOCR 원본 우선 인식 유지 / 전처리 전체 비교 '+(compareAll?'선택':'자동 판단')+'\n현재 음성 문자 사본(기존 OCR 또는 사용자 편집):\n'+(baseline||'(없음)'));
+  appendOCRLog('OCR v1.2 / v1.0 PaddleOCR 원본 우선 + 2열 보기 구조 / 전처리 전체 비교 '+(compareAll?'선택':'자동 판단')+'\n현재 음성 문자 사본(기존 OCR 또는 사용자 편집):\n'+(baseline||'(없음)'));
   const candidates=await runPaddleOCR(source,force,addPaddleResult,localFiles,compareAll);
   if(draft.question!==source)throw Error('학습문제 이미지가 변경되었습니다.');
   const preferred=paddlePreferred(candidates);
